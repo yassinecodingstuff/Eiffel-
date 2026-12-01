@@ -104,7 +104,7 @@ button{font:inherit;color:inherit}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
 .tools{display:flex;align-items:center;gap:1.2rem}
-.lang{display:flex;gap:.45rem;font:500 .75rem/1 var(--text);letter-spacing:.08em;color:var(--g2)}
+.lang{display:flex;margin:0;gap:.45rem;font:500 .75rem/1 var(--text);letter-spacing:.08em;color:var(--g2)}
 .lang [aria-current="true"]{color:var(--paper)}
 .tools .btn{padding:.9em 1.35em}
 .burger{display:none;align-items:center;gap:.7rem;background:none;border:0;padding:.6rem 0;font:600 .75rem/1 var(--text);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
