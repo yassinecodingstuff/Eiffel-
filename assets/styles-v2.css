@@ -104,7 +104,7 @@ button{font:inherit;color:inherit}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
 .tools{display:flex;align-items:center;gap:1.2rem}
-.lang{display:flex;gap:.45rem;font:500 .75rem/1 var(--text);letter-spacing:.08em;color:var(--g2)}
+.lang{display:flex;margin:0;gap:.45rem;font:500 .75rem/1 var(--text);letter-spacing:.08em;color:var(--g2)}
 .lang [aria-current="true"]{color:var(--paper)}
 .tools .btn{padding:.9em 1.35em}
 .burger{display:none;align-items:center;gap:.7rem;background:none;border:0;padding:.6rem 0;font:600 .75rem/1 var(--text);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
@@ -164,7 +164,7 @@ button{font:inherit;color:inherit}
 .bloc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem clamp(2rem,7vw,7rem);align-items:center;max-width:66rem;margin-inline:auto}
 .band:nth-child(even) .bloc-fig{order:2}
 .bloc-fig{margin:0}
-.bloc-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.bloc-fig img,.bloc-fig video{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--g3)}
 .bloc-text h3{margin:0 0 1.1rem;font:300 clamp(2rem,3.3vw,3.2rem)/1 var(--display);letter-spacing:-.045em}
 .bloc-text p{max-width:26rem;margin:0}
 .bloc-text .btn{margin-top:1.75rem}
@@ -208,7 +208,7 @@ figcaption{display:flex;align-items:center;gap:.65rem;margin-top:.85rem;font:ita
 .poster{grid-column:8/13;display:flex;flex-direction:column;justify-content:space-between;gap:3rem;min-height:clamp(24rem,38vw,36rem);padding:clamp(1.5rem,2.8vw,2.75rem)}
 .poster-addr{display:grid;gap:.2em;justify-items:start;margin:0;font:300 clamp(2.4rem,4.3vw,4.4rem)/.95 var(--display);letter-spacing:-.045em}
 .poster-addr .ico{width:.6em;height:.6em;stroke-width:1.1;transform:rotate(90deg);margin:.12em 0 .06em .04em;color:var(--rose)}
-.poster-foot{display:grid;gap:1.5rem;justify-items:center;text-align:center}
+.poster-foot{display:grid;gap:1.5rem;justify-items:center;text-align:center;margin-block:auto}
 .poster-foot .xrule{color:var(--rose)}
 .poster-foot .btn-line:hover{background:var(--rose);color:var(--ink);border-color:var(--rose)}
 @media (max-width:900px){.venir-main,.poster{grid-column:1/-1}}

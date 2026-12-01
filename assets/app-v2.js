@@ -12,6 +12,11 @@
     $$('[data-billet]').forEach(function (a) { a.href = BILLETTERIE_URL; a.target = '_blank'; a.rel = 'noopener'; });
   }
 
+  /* ---------- Films : immobiles si la personne demande moins d'animation ---------- */
+  if (calm) {
+    $$('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+  }
+
   /* ---------- Menu mobile ---------- */
   var burger = $('.burger'), menu = $('#menu');
   function setMenu(open) {
