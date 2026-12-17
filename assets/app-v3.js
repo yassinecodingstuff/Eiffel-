@@ -53,7 +53,7 @@
 
   /* ---------- Barre : fond au défilement, rubrique active ---------- */
   var barre = $('[data-barre]');
-  var liens = $$('.nav a');
+  var liens = $$('.barre a[class^="nav-"]');
   var sections = liens.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
   var attente = false;
   function rafraichir() {
