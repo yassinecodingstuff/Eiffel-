@@ -10,39 +10,50 @@
 <meta property="og:description" content="Exposition immersive. Paris, du 18 mars au 20 septembre 2027.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="../assets/styles-v3.css">
-<script>/* l'unité de la maquette, corrigée de la barre de défilement */
-(function(){function u(){document.documentElement.style.setProperty('--u',Math.min(document.documentElement.clientWidth,1440)/1440)}
-u();addEventListener('resize',u)})();</script>
 </head>
 <body>
 
 <svg width="0" height="0" aria-hidden="true" style="position:absolute">
   <symbol id="i-x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke">
-    <rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></symbol>
+    <rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/>
+  </symbol>
   <symbol id="i-fl" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.7">
-    <path d="M1 12h24"/><path d="M14 1c0 6.1 4.9 11 11 11-6.1 0-11 4.9-11 11"/></symbol>
+    <path d="M1 12h24"/><path d="M14 1c0 6.1 4.9 11 11 11-6.1 0-11 4.9-11 11"/>
+  </symbol>
   <symbol id="i-fl-g" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.7">
-    <path d="M27 12H3"/><path d="M14 1C14 7.1 9.1 12 3 12c6.1 0 11 4.9 11 11"/></symbol>
-  <symbol id="i-fl-b" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="2.4">
-    <path d="M12 1v24"/><path d="M1 14c6.1 0 11 4.9 11 11 0-6.1 4.9-11 11-11"/></symbol>
-  <symbol id="i-fl-deco" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2.9">
-    <path d="M1.5 12h23"/><path d="M14 1.4c0 5.9 4.7 10.6 10.6 10.6C18.7 12 14 16.7 14 22.6"/></symbol>
+    <path d="M27 12H3"/><path d="M14 1C14 7.1 9.1 12 3 12c6.1 0 11 4.9 11 11"/>
+  </symbol>
+  <symbol id="i-fl-b" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="1.7">
+    <path d="M12 1v24"/><path d="M1 14c6.1 0 11 4.9 11 11 0-6.1 4.9-11 11-11"/>
+  </symbol>
+  <symbol id="i-fl-deco" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2.7">
+    <path d="M1.5 12h23"/><path d="M14 1.4c0 5.9 4.7 10.6 10.6 10.6C18.7 12 14 16.7 14 22.6"/>
+  </symbol>
   <symbol id="i-cadre" viewBox="0 0 92 44" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke">
-    <rect x=".5" y=".5" width="91" height="43"/><path d="M.5.5l91 43M91.5.5l-91 43"/></symbol>
+    <rect x=".5" y=".5" width="91" height="43"/><path d="M.5.5l91 43M91.5.5l-91 43"/>
+  </symbol>
 </svg>
 
 <a class="saut" href="#principal">Aller au contenu</a>
 
 <header class="barre" data-barre>
-  <a class="marque" href="#accueil" aria-label="Gustave Eiffel, accueil"><img src="../assets/v3-logo.png" alt="" width="1000" height="460"></a>
-  <a class="nav-1" href="#experience">L’expérience</a>
-  <a class="nav-2" href="#infos">Infos pratiques</a>
-  <a class="nav-3" href="#accessibilite">Accessibilité</a>
-  <a class="nav-4" href="#questions">Questions</a>
-  <a class="nav-5" href="#groupes">Groupes</a>
-  <p class="langue" aria-label="Langue"><span aria-current="true" lang="fr">FR</span><span aria-hidden="true">/</span><span lang="en">EN</span></p>
-  <a class="bt bt-terre bt-barre" href="#infos" data-billet>Billetterie</a>
-  <button class="brule" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
+  <div class="env">
+    <a class="marque" href="#accueil" aria-label="Gustave Eiffel, accueil"><img src="../assets/logo-complet-blanc.png" alt="" width="900" height="409"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#experience">L’expérience</a></li>
+        <li><a href="#infos">Infos pratiques</a></li>
+        <li><a href="#accessibilite">Accessibilité</a></li>
+        <li><a href="#questions">Questions</a></li>
+        <li><a href="#groupes">Groupes</a></li>
+      </ul>
+    </nav>
+    <div class="outils">
+      <p class="langue" aria-label="Langue"><span aria-current="true" lang="fr">FR</span><span aria-hidden="true">/</span><span lang="en">EN</span></p>
+      <a class="bt bt-terre" href="#infos" data-billet>Billetterie</a>
+      <button class="brule" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
+    </div>
+  </div>
 </header>
 
 <div class="menu" id="menu" hidden>
@@ -56,91 +67,99 @@ u();addEventListener('resize',u)})();</script>
     </ul>
   </nav>
   <div class="menu-pied">
-    <a class="bt bt-terre" href="#infos" data-billet>Billetterie <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+    <a class="bt bt-terre" href="#infos" data-billet>Billetterie <svg class="ico" aria-hidden="true"><use href="#i-fl"/></svg></a>
     <p class="langue" aria-label="Langue"><span aria-current="true" lang="fr">FR</span><span aria-hidden="true">/</span><span lang="en">EN</span></p>
   </div>
 </div>
 
 <main id="principal">
+
+<!-- ====================================================== Accueil ==== -->
 <div data-vue="accueil">
 
-  <!-- ============================================================ Héros -->
   <section class="heros">
-    <div class="heros-fond"><img src="../assets/v3-heros.jpg" alt="Gustave Eiffel de dos, tenant une maquette de la tour dans sa main levée." width="1600" height="2012" fetchpriority="high"></div>
-    <p class="sus">Exposition immersive</p>
-    <h1>Gustave Eiffel</h1>
-    <a class="bt bt-terre bt-heros" href="#infos" data-billet>Réserver un billet <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+    <div class="heros-fond"><img src="../assets/v3-heros.jpg" alt="Gustave Eiffel, de dos, tenant une maquette de la tour dans sa main levée." width="2000" height="1350" fetchpriority="high"></div>
+    <div class="env">
+      <div class="heros-haut">
+        <p class="sus">Exposition immersive</p>
+        <a class="bt bt-terre" href="#infos" data-billet>Réserver un billet <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+      </div>
+      <h1>Gustave Eiffel</h1>
+    </div>
   </section>
 
   <div class="bandeau">
-    <p class="d-1">18 <b>Mars</b> 2027</p>
-    <span class="d-fl-1" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl"/></svg></span>
-    <p class="d-2">20 <b>Sept.</b> 2027</p>
-    <span class="d-fl-2" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl"/></svg></span>
-    <p class="d-3">Paris</p>
+    <div class="env">
+      <ol>
+        <li>18 <b>Mars</b> 2027</li>
+        <li class="fle" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl"/></svg></li>
+        <li>20 <b>Sept.</b> 2027</li>
+        <li class="fle" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl"/></svg></li>
+        <li>Paris</li>
+      </ol>
+    </div>
   </div>
 
-  <!-- ====================================================== L'exposition -->
-  <section class="tab t1" id="experience">
+  <!-- ------------------------------------------------ L'expérience -->
+  <section class="tab tab--d" id="experience">
     <div class="tab-img"><img src="../assets/v3-exposition.jpg" alt="Gustave Eiffel penché sur une planche à dessin, un compas à la main." width="1700" height="814" loading="lazy"></div>
     <div class="env">
-      <h2>L’exposition</h2><span class="trait"></span>
-      <p>Né à Dijon en 1832, Gustave Eiffel dirige à 26 ans le chantier d’un pont de 500 mètres sur la Garonne. Suivront le viaduc de Garabit et l’ossature de la statue de la Liberté.</p>
-      <a class="bt bt-noir" href="#infos" data-billet>Réserver un billet</a>
+      <h2><span>L’exposition</span></h2>
+      <div class="tab-bas">
+        <p>Avant la tour, il y avait un homme. Une exposition immersive le raconte, entre projections à 360°, décors et maquettes. Comptez 1 h 15 de visite, dès 6 ans.</p>
+        <a class="bt bt-noir" href="#infos" data-billet>Réserver un billet</a>
+      </div>
     </div>
   </section>
 
-  <section class="tab t2">
+  <section class="tab tab--g">
     <div class="tab-img"><img src="../assets/v3-homme.jpg" alt="Silhouette de Gustave Eiffel saisie en mouvement, le geste flou." width="1700" height="885" loading="lazy"></div>
     <div class="env">
-      <h2>L’homme</h2><span class="trait"></span>
-      <span class="croix" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <p>Né à Dijon en 1832, Gustave Eiffel dirige à 26 ans le chantier d’un pont de 500 mètres sur la Garonne. Suivront le viaduc de Garabit et l’ossature de la statue de la Liberté.</p>
+      <h2><span>L’homme</span></h2>
+      <div class="tab-bas">
+        <p><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Né à Dijon en 1832, Gustave Eiffel dirige à 26 ans le chantier d’un pont de 500 mètres sur la Garonne. Suivront le viaduc de Garabit et l’ossature de la statue de la Liberté.</p>
+      </div>
     </div>
   </section>
 
-  <section class="tab t3">
+  <section class="tab tab--d">
     <div class="tab-img"><img src="../assets/v3-tour.jpg" alt="Maquette de la tour Eiffel posée sur une table d’atelier." width="1760" height="825" loading="lazy"></div>
     <div class="env">
-      <h2>La tour</h2><span class="trait"></span>
-      <span class="croix" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <p>Deux ans, deux mois et cinq jours de chantier. En 1889, elle ouvre l’Exposition universelle. Eiffel en fait ensuite un laboratoire pour la météo, la radio et l’étude du vent.</p>
-      <span class="fleche" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl-deco"/></svg></span>
+      <h2><span>La tour</span></h2>
+      <span class="fleche-deco" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl-deco"/></svg></span>
+      <div class="tab-bas">
+        <p><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Deux ans, deux mois et cinq jours de chantier. En 1889, elle ouvre l’Exposition universelle. Eiffel en fait ensuite un laboratoire pour la météo, la radio et l’étude du vent.</p>
+      </div>
     </div>
   </section>
 
-  <!-- ==================================================== Infos pratiques -->
-  <section class="infos" id="infos">
+  <!-- --------------------------------------------- Infos pratiques -->
+  <section class="infos sur-terre" id="infos">
     <div class="env">
       <h2>Infos pratiques</h2>
       <p class="infos-chapo">Billets datés, entrée par créneau de 30 minutes</p>
 
-      <span class="croix croix-avant" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <p class="avant-1">Avant</p><span class="trait"></span>
-      <p class="avant-2">de venir</p><span class="trait"></span>
-      <p class="quand-1">18.Mars.2027</p>
-      <span class="quand-fl" aria-hidden="true"><svg viewBox="0 0 24 28"><use href="#i-fl-b"/></svg></span>
-      <p class="quand-2">20.Sept.2027</p>
+      <div class="infos-g">
+        <p class="venir"><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span><span>Avant<br>de venir</span></p>
+        <p class="quand">18.Mars.2027<i aria-hidden="true"><svg viewBox="0 0 24 28"><use href="#i-fl-b"/></svg></i>20.Sept.2027</p>
+      </div>
 
-      <span class="trait ip-f1"></span><span class="trait ip-f2"></span><span class="trait ip-f3"></span>
-      <span class="trait ip-f4"></span><span class="trait ip-f5"></span><span class="trait ip-f6"></span>
-
-      <dl>
-        <div class="ligne"><dt class="ip-l1">Dates</dt>
-          <dd><span class="croix ip-x1" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v1">Du 18 mars au 20 septembre 2027.</span></dd></div>
-        <div class="ligne"><dt class="ip-l2">Horaires</dt>
-          <dd><span class="croix ip-x2" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v2">Tous les jours de 10 h à 19 h. Nocturne le vendredi jusqu’à 22 h. Dernière entrée 1 h 15 avant la fermeture.</span></dd></div>
-        <div class="ligne"><dt class="ip-l3">Durée</dt>
-          <dd><span class="croix ip-x3" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v3">Comptez 1 h 15. L’entrée se fait à l’heure réservée, la visite à votre rythme.</span></dd></div>
-        <div class="ligne"><dt class="ip-l4">Lieu</dt>
-          <dd><span class="croix ip-x4" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v4">10 avenue Jacques-Chirac, 75015 Paris. <a href="#accessibilite">Voir l’accès</a></span></dd></div>
-        <div class="ligne"><dt class="ip-l5">Public</dt>
-          <dd><span class="croix ip-x5" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v5">Dès 6 ans. Les moins de 14 ans viennent accompagnés d’un adulte.</span></dd></div>
-        <div class="ligne"><dt class="ip-l6">Mobilité réduite</dt>
-          <dd><span class="croix ip-x6" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span><span class="ip-v6">Parcours de plain-pied, accessible en fauteuil roulant. Des assises sont disponibles dans chaque salle.</span></dd></div>
-        <div class="ligne"><dt class="ip-l7">Tarifs</dt>
-          <dd><span class="croix ip-x7" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-            <ul class="ip-tarifs">
+      <dl class="infos-d">
+        <div class="ligne"><dt>Dates</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Du 18 mars au 20 septembre 2027.</dd></div>
+        <div class="ligne"><dt>Horaires</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Tous les jours de 10 h à 19 h. Nocturne le vendredi jusqu’à 22 h. Dernière entrée 1 h 15 avant la fermeture.</dd></div>
+        <div class="ligne"><dt>Durée</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Comptez 1 h 15. L’entrée se fait à l’heure réservée, la visite à votre rythme.</dd></div>
+        <div class="ligne"><dt>Lieu</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>10 avenue Jacques-Chirac, 75015 Paris. <a href="#accessibilite">Voir l’accès</a></dd></div>
+        <div class="ligne"><dt>Public</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Dès 6 ans. Les moins de 14 ans viennent accompagnés d’un adulte.</dd></div>
+        <div class="ligne"><dt>Mobilité réduite</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>Parcours de plain-pied, accessible en fauteuil roulant. Des assises sont disponibles dans chaque salle.</dd></div>
+        <div class="ligne"><dt>Tarifs</dt>
+          <dd><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span>
+            <ul class="tarifs">
               <li><span>Plein tarif</span><i></i><b>19 €</b></li>
               <li><span>Tarif réduit</span><i></i><b>15 €</b><small>Étudiants, demandeurs d’emploi, plus de 65 ans</small></li>
               <li><span>Enfant, de 6 à 12 ans</span><i></i><b>12 €</b></li>
@@ -149,193 +168,174 @@ u();addEventListener('resize',u)})();</script>
           </dd></div>
       </dl>
 
-      <a class="bt bt-noir" href="#infos" data-billet>Réserver un billet <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+      <div class="infos-fin"><a class="bt bt-noir" href="#infos" data-billet>Réserver un billet <svg aria-hidden="true"><use href="#i-fl"/></svg></a></div>
     </div>
   </section>
 
-  <!-- ===================================================== Accessibilité -->
-  <section class="acces" id="accessibilite">
+  <!-- ---------------------------------------------- Accessibilité -->
+  <section class="acces sur-noir" id="accessibilite">
     <div class="env">
-      <p class="eyebrow">Accessibilité</p>
-      <span class="croix" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <h2>Accessibilité</h2><span class="trait"></span>
-
-      <span class="trait ac-f1"></span><span class="trait ac-f2"></span><span class="trait ac-f3"></span>
-      <span class="trait ac-f4"></span><span class="trait ac-f5"></span><span class="trait ac-f6"></span><span class="trait ac-f7"></span>
-
-      <dl>
-        <div class="ligne"><dt class="ac-l1">Adresse</dt><dd class="ac-v1">10 avenue Jacques-Chirac, 75015 Paris</dd></div>
-        <div class="ligne"><dt class="ac-l2">Métro</dt><dd class="ac-v2">Ligne 6, station Bir-Hakeim</dd></div>
-        <div class="ligne"><dt class="ac-l3">RER</dt><dd class="ac-v3">Ligne C, gare Champ de Mars – Tour Eiffel</dd></div>
-        <div class="ligne"><dt class="ac-l4">Bus</dt><dd class="ac-v4">Lignes 30, 42 et 82</dd></div>
-        <div class="ligne"><dt class="ac-l5">Vélo</dt><dd class="ac-v5">Arceaux devant l’entrée, station Vélib’ à proximité</dd></div>
-        <div class="ligne"><dt class="ac-l6">Voiture</dt><dd class="ac-v6">Pas de parking sur place. Un dépose-minute est réservé aux personnes à mobilité réduite.</dd></div>
-      </dl>
-
-      <div class="carte">
-        <p class="ca-1">10 avenue</p>
-        <p class="ca-2">Jacques</p>
-        <p class="ca-3">Chirac</p>
-        <p class="ca-4">75015 Paris</p>
-        <a class="bt bt-terre-txt" href="https://www.google.com/maps/search/?api=1&amp;query=10+avenue+Jacques-Chirac+75015+Paris" target="_blank" rel="noopener">Ouvrir l’itinéraire <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+      <p class="sur-titre">Accessibilité</p>
+      <h2><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span><span>Accessibilité</span></h2>
+      <div class="acces-grille">
+        <dl>
+          <div class="ligne"><dt>Adresse</dt><dd>10 avenue Jacques-Chirac, 75015 Paris</dd></div>
+          <div class="ligne"><dt>Métro</dt><dd>Ligne 6, station Bir-Hakeim</dd></div>
+          <div class="ligne"><dt>RER</dt><dd>Ligne C, gare Champ de Mars – Tour Eiffel</dd></div>
+          <div class="ligne"><dt>Bus</dt><dd>Lignes 30, 42 et 82</dd></div>
+          <div class="ligne"><dt>Vélo</dt><dd>Arceaux devant l’entrée, station Vélib’ à proximité</dd></div>
+          <div class="ligne"><dt>Voiture</dt><dd>Pas de parking sur place. Un dépose-minute est réservé aux personnes à mobilité réduite.</dd></div>
+        </dl>
+        <div class="carte">
+          <p>10 avenue<span>Jacques<br>Chirac</span><span>75015 Paris</span></p>
+          <a class="bt bt-terre-txt" href="https://www.google.com/maps/search/?api=1&amp;query=10+avenue+Jacques-Chirac+75015+Paris" target="_blank" rel="noopener">Ouvrir l’itinéraire <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ========================================================= En images -->
+  <!-- -------------------------------------------------- En images -->
   <section class="gal" id="images">
-    <span class="trait gal-f"></span>
-    <div class="env">
-      <span class="croix" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <h2>En images</h2><span class="trait"></span>
-      <p class="eyebrow">Campagne et scénographie</p>
+    <div class="gal-tete env">
+      <h2><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span><span>En images</span></h2>
+      <p class="sur-titre">Campagne et scénographie</p>
     </div>
+    <span class="fleche-deco" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl-deco"/></svg></span>
     <div class="gal-grille">
-      <button class="gi-1" type="button" data-img data-legende="Gustave Eiffel en mouvement, chapeau à la main.">
+      <button type="button" data-img data-legende="Gustave Eiffel en mouvement, chapeau à la main.">
         <img src="../assets/v3-images-1.jpg" alt="Gustave Eiffel en mouvement, chapeau à la main. Agrandir." width="900" height="1748" loading="lazy"></button>
-      <button class="gi-2" type="button" data-img data-legende="Gustave Eiffel de dos, les mains dans le dos.">
+      <button type="button" data-img data-legende="Gustave Eiffel de dos, les mains dans le dos.">
         <img src="../assets/v3-images-2.jpg" alt="Gustave Eiffel de dos, les mains dans le dos. Agrandir." width="830" height="1798" loading="lazy"></button>
-      <button class="gi-3" type="button" data-img data-legende="Sous l’arche de la tour, l’ingénieur de profil.">
+      <button type="button" data-img data-legende="Sous l’arche de la tour, l’ingénieur de profil.">
         <img src="../assets/v3-images-3.jpg" alt="Sous l’arche de la tour, l’ingénieur de profil. Agrandir." width="830" height="1799" loading="lazy"></button>
     </div>
-    <span class="fleche fleche-1" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl-deco"/></svg></span>
-    <span class="fleche fleche-2" aria-hidden="true"><svg viewBox="0 0 28 24"><use href="#i-fl-deco"/></svg></span>
   </section>
 
-  <!-- ========================================================= Questions -->
-  <section class="faq" id="questions">
-    <span class="faq-filigrane" aria-hidden="true"><img src="../assets/v3-filigrane.png" alt="" width="1200" height="552" loading="lazy"></span>
+  <!-- -------------------------------------------------- Questions -->
+  <section class="faq sur-papier" id="questions">
+    <img class="faq-filigrane" src="../assets/v3-filigrane.png" alt="" width="900" height="409" loading="lazy" aria-hidden="true">
     <div class="env">
-      <p class="eyebrow">Visite et billetterie</p>
-      <span class="croix" aria-hidden="true"><svg preserveAspectRatio="none"><use href="#i-x"/></svg></span>
-      <p class="faq-t1">Questions</p><span class="trait"></span>
-      <p class="faq-t2">pratiques</p><span class="trait"></span>
-      <h2 class="sr">Questions pratiques</h2>
-      <div class="onglets" role="tablist" aria-label="Thème des questions">
-        <button class="ong" type="button" role="tab" id="o-visite" aria-controls="p-visite" aria-selected="true">La visite</button>
-        <button class="ong" type="button" role="tab" id="o-billets" aria-controls="p-billets" aria-selected="false" tabindex="-1">La billetterie</button>
-      </div>
-      <p class="faq-note">Vous ne trouvez pas la réponse ? <a href="mailto:bonjour@expo-gustave-eiffel.fr">Écrivez-nous</a>.</p>
-
-      <div class="faq-liste">
-        <div role="tabpanel" id="p-visite" aria-labelledby="o-visite">
-          <details class="qr" open><summary>Combien de temps dure la visite ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Comptez 1 h 15 en moyenne. Le parcours est libre : vous pouvez rester plus longtemps dans une salle ou revenir sur vos pas.</p></details>
-          <details class="qr"><summary>L’exposition convient-elle aux enfants ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Dès 6 ans. Les moins de 14 ans viennent accompagnés d’un adulte. Un livret de visite leur est remis à l’entrée.</p></details>
-          <details class="qr"><summary>Le lieu est-il accessible en fauteuil roulant ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Oui, le parcours est de plain-pied. Des assises sont disponibles dans chaque salle et un fauteuil peut être prêté à l’accueil.</p></details>
-          <details class="qr"><summary>Les projections peuvent-elles gêner ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Deux salles utilisent des lumières clignotantes et un son enveloppant. Elles sont signalées à l’entrée et contournables.</p></details>
-          <details class="qr"><summary>Peut-on prendre des photos ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Oui, sans flash ni trépied. Les vidéos sont réservées à un usage privé.</p></details>
-          <details class="qr"><summary>Y a-t-il un vestiaire ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Un vestiaire gratuit accueille manteaux et sacs de moins de 55 × 35 × 25 cm. Les valises ne sont pas acceptées.</p></details>
+      <p class="faq-chapo">Visite et billetterie</p>
+      <div class="faq-grille">
+        <div>
+          <h2><span class="croix" aria-hidden="true"><svg><use href="#i-x"/></svg></span><span>Questions<br>pratiques</span></h2>
+          <div class="onglets" role="tablist" aria-label="Thème des questions">
+            <button class="ong" type="button" role="tab" id="o-visite" aria-controls="p-visite" aria-selected="true">La visite</button>
+            <button class="ong" type="button" role="tab" id="o-billets" aria-controls="p-billets" aria-selected="false" tabindex="-1">La billetterie</button>
+          </div>
+          <p class="faq-note">Vous ne trouvez pas la réponse ? <a href="mailto:bonjour@expo-gustave-eiffel.fr">Écrivez-nous</a>.</p>
         </div>
-        <div role="tabpanel" id="p-billets" aria-labelledby="o-billets" hidden>
-          <details class="qr" open><summary>Faut-il réserver à l’avance ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>C’est conseillé : l’entrée se fait par créneau de 30 minutes et les week-ends partent vite. Les places restantes sont vendues sur place.</p></details>
-          <details class="qr"><summary>Puis-je changer la date de mon billet ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Oui, jusqu’à 24 heures avant le créneau réservé, depuis le lien reçu par courriel.</p></details>
-          <details class="qr"><summary>Les billets sont-ils remboursables ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Ils ne le sont pas, sauf annulation de notre fait. L’échange reste possible dans les conditions ci-dessus.</p></details>
-          <details class="qr"><summary>Qui a droit au tarif réduit ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>Les étudiants, les demandeurs d’emploi et les plus de 65 ans, sur présentation d’un justificatif à l’entrée.</p></details>
-          <details class="qr"><summary>Et pour un groupe ?<i class="pm" aria-hidden="true"></i></summary>
-            <p>À partir de dix personnes, un créneau vous est réservé. <a href="#reserver-groupe">Demandez un devis</a>.</p></details>
+        <div>
+          <div role="tabpanel" id="p-visite" aria-labelledby="o-visite">
+            <details class="qr" open><summary>Combien de temps dure la visite ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Comptez 1 h 15 en moyenne. Le parcours est libre : vous pouvez rester plus longtemps dans une salle ou revenir sur vos pas.</p></details>
+            <details class="qr"><summary>L’exposition convient-elle aux enfants ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Dès 6 ans. Les moins de 14 ans viennent accompagnés d’un adulte. Un livret de visite leur est remis à l’entrée.</p></details>
+            <details class="qr"><summary>Le lieu est-il accessible en fauteuil roulant ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Oui, le parcours est de plain-pied. Des assises sont disponibles dans chaque salle et un fauteuil peut être prêté à l’accueil.</p></details>
+            <details class="qr"><summary>Les projections peuvent-elles gêner ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Deux salles utilisent des lumières clignotantes et un son enveloppant. Elles sont signalées à l’entrée et contournables.</p></details>
+            <details class="qr"><summary>Peut-on prendre des photos ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Oui, sans flash ni trépied. Les vidéos sont réservées à un usage privé.</p></details>
+            <details class="qr"><summary>Y a-t-il un vestiaire ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Un vestiaire gratuit accueille manteaux et sacs de moins de 55 × 35 × 25 cm. Les valises ne sont pas acceptées.</p></details>
+          </div>
+          <div role="tabpanel" id="p-billets" aria-labelledby="o-billets" hidden>
+            <details class="qr" open><summary>Faut-il réserver à l’avance ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>C’est conseillé : l’entrée se fait par créneau de 30 minutes et les week-ends partent vite. Les places restantes sont vendues sur place.</p></details>
+            <details class="qr"><summary>Puis-je changer la date de mon billet ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Oui, jusqu’à 24 heures avant le créneau réservé, depuis le lien reçu par courriel.</p></details>
+            <details class="qr"><summary>Les billets sont-ils remboursables ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Ils ne le sont pas, sauf annulation de notre fait. L’échange reste possible dans les conditions ci-dessus.</p></details>
+            <details class="qr"><summary>Qui a droit au tarif réduit ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>Les étudiants, les demandeurs d’emploi et les plus de 65 ans, sur présentation d’un justificatif à l’entrée.</p></details>
+            <details class="qr"><summary>Et pour un groupe ?<i class="pm" aria-hidden="true"></i></summary>
+              <p>À partir de dix personnes, un créneau vous est réservé. <a href="#reserver-groupe">Demandez un devis</a>.</p></details>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================================================== Revue de presse -->
-  <section class="presse" data-carrousel>
+  <!-- ------------------------------------------- Revue de presse -->
+  <section class="presse sur-noir" data-carrousel>
     <div class="env">
-      <span class="trait"></span>
       <div class="presse-tete">
-        <p class="eyebrow">Revue de presse</p>
+        <p>Revue de presse</p>
         <div class="fleches">
           <button type="button" data-prec aria-label="Citation précédente"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg></button>
           <button type="button" data-suiv aria-label="Citation suivante"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl"/></svg></button>
         </div>
       </div>
       <div class="piste" data-piste tabindex="0" aria-label="Citations de presse">
-        <article><span class="cadre" aria-hidden="true"><svg viewBox="0 0 92 44"><use href="#i-cadre"/></svg></span><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
-        <article><span class="cadre" aria-hidden="true"><svg viewBox="0 0 92 44"><use href="#i-cadre"/></svg></span><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
-        <article><span class="cadre" aria-hidden="true"><svg viewBox="0 0 92 44"><use href="#i-cadre"/></svg></span><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
-        <article><span class="cadre" aria-hidden="true"><svg viewBox="0 0 92 44"><use href="#i-cadre"/></svg></span><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
+        <article><svg class="logo-media" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
+        <article><svg class="logo-media" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
+        <article><svg class="logo-media" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
+        <article><svg class="logo-media" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><h3>Nom du média</h3><blockquote>« Citation à venir. »</blockquote></article>
       </div>
     </div>
   </section>
 
-  <!-- ========================================= Groupes et privatisations -->
-  <section class="grp" id="groupes">
+  <!-- ------------------------------ Groupes et privatisations -->
+  <section class="grp sur-papier" id="groupes">
     <div class="env">
-      <span class="trait trait-haut"></span>
-      <div class="grp-tete">
-        <p class="eyebrow">Groupes et privatisations</p>
-        <p class="eyebrow-d">Réponse sous 48 heures</p>
-      </div>
-      <p class="grp-t1">Groupes et</p><span class="trait"></span>
-      <p class="grp-t2">privatisations</p><span class="trait"></span>
-      <h2 class="sr">Groupes et privatisations</h2>
-
-      <div class="carton carton-1">
-        <span class="trait"></span>
-        <svg class="motif" viewBox="0 0 60 60" fill="none" stroke="currentColor" aria-hidden="true">
-          <g stroke-width="1" vector-effect="non-scaling-stroke">
-            <g transform="translate(40,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(20,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(20,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(0,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(0,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-          </g></svg>
-        <h3>Groupes</h3>
-        <p>Classes, associations, comités d’entreprise : à partir de 10 personnes, un créneau vous est réservé. Un médiateur peut accompagner la visite.</p>
-        <ul class="faits">
-          <li><span class="trait ff1"></span><span class="mini fm1" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx1">À partir de 10 personnes</span></li>
-          <li><span class="trait ff2"></span><span class="mini fm2" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx2">14 € par personne, un accompagnateur invité pour dix</span></li>
-          <li><span class="trait ff3"></span><span class="mini fm3" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx3">Dossier pédagogique pour les enseignants</span></li>
-        </ul>
-        <span class="trait ff4"></span>
-        <a class="bt bt-noir" href="#reserver-groupe">Réserver pour un groupe <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
-      </div>
-
-      <div class="carton carton-2">
-        <span class="trait"></span>
-        <svg class="motif" viewBox="0 0 80 80" fill="none" stroke="currentColor" aria-hidden="true">
-          <g stroke-width="1" vector-effect="non-scaling-stroke">
-            <g transform="translate(0,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(20,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(40,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(60,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(0,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(60,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(0,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(60,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(0,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(20,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(40,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-            <g transform="translate(60,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
-          </g></svg>
-        <h3>Privatisations</h3>
-        <p>Le matin avant l’ouverture ou en soirée, l’exposition se loue pour une visite privée, un cocktail ou un séminaire.</p>
-        <ul class="faits">
-          <li><span class="trait ff1"></span><span class="mini fm1" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx1">Jusqu’à 300 invités</span></li>
-          <li><span class="trait ff2"></span><span class="mini fm2" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx2">Visite privée, cocktail, séminaire</span></li>
-          <li><span class="trait ff3"></span><span class="mini fm3" aria-hidden="true"><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i><i><svg><use href="#i-x"/></svg></i></span><span class="fx3">Devis sous 48 heures</span></li>
-        </ul>
-        <span class="trait ff4"></span>
-        <a class="bt bt-noir" href="#privatisation">Organiser un événement <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+      <p class="grp-tete"><span>Groupes et privatisations</span><span>Réponse sous 48 heures</span></p>
+      <h2><span>Groupes et<br>privatisations</span></h2>
+      <div class="grp-grille">
+        <div class="carton">
+          <svg class="motif" viewBox="0 0 60 60" fill="none" stroke="currentColor" aria-hidden="true">
+            <g stroke-width="1" vector-effect="non-scaling-stroke">
+              <g transform="translate(40,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(20,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(20,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(0,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(0,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+            </g>
+          </svg>
+          <h3>Groupes</h3>
+          <p>Classes, associations, comités d’entreprise : à partir de 10 personnes, un créneau vous est réservé. Un médiateur peut accompagner la visite.</p>
+          <ul class="faits">
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>À partir de 10 personnes</li>
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>14 € par personne, un accompagnateur invité pour dix</li>
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>Dossier pédagogique pour les enseignants</li>
+          </ul>
+          <a class="bt bt-noir" href="#reserver-groupe">Réserver pour un groupe <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+        </div>
+        <div class="carton">
+          <svg class="motif" viewBox="0 0 80 80" fill="none" stroke="currentColor" aria-hidden="true">
+            <g stroke-width="1" vector-effect="non-scaling-stroke">
+              <g transform="translate(0,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(20,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(40,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(60,0)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(0,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(60,20)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(0,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(60,40)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(0,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(20,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(40,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+              <g transform="translate(60,60)"><rect x=".5" y=".5" width="19" height="19"/><path d="M.5.5l19 19M19.5.5l-19 19"/></g>
+            </g>
+          </svg>
+          <h3>Privatisations</h3>
+          <p>Le matin avant l’ouverture ou en soirée, l’exposition se loue pour une visite privée, un cocktail ou un séminaire.</p>
+          <ul class="faits">
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>Jusqu’à 300 invités</li>
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>Visite privée, cocktail, séminaire</li>
+            <li><span class="mini" aria-hidden="true"><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span><span class="croix"><svg><use href="#i-x"/></svg></span></span>Devis sous 48 heures</li>
+          </ul>
+          <a class="bt bt-noir" href="#privatisation">Organiser un événement <svg aria-hidden="true"><use href="#i-fl"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
 </div>
 
-<!-- ============================================== Pages secondaires ==== -->
+<!-- ============================================ Pages secondaires ==== -->
 <section class="page" data-vue="reserver-groupe" hidden>
-  <div class="dedans">
-    <a class="retour" href="#groupes"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
+  <div class="env">
+    <a class="retour" href="#groupes"><svg width="20" height="17" viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
     <h1>Réserver pour un groupe</h1>
     <div class="page-grille">
       <div>
@@ -367,8 +367,8 @@ u();addEventListener('resize',u)})();</script>
 </section>
 
 <section class="page" data-vue="privatisation" hidden>
-  <div class="dedans">
-    <a class="retour" href="#groupes"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
+  <div class="env">
+    <a class="retour" href="#groupes"><svg width="20" height="17" viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
     <h1>Organiser un événement</h1>
     <div class="page-grille">
       <div>
@@ -400,8 +400,8 @@ u();addEventListener('resize',u)})();</script>
 </section>
 
 <section class="page" data-vue="mentions-legales" hidden>
-  <div class="dedans">
-    <a class="retour" href="#accueil"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
+  <div class="env">
+    <a class="retour" href="#accueil"><svg width="20" height="17" viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
     <h1>Mentions légales</h1>
     <h2>Éditeur</h2>
     <p>Exposition « Gustave Eiffel, l’homme derrière la tour », 10 avenue Jacques-Chirac, 75015 Paris.</p>
@@ -413,8 +413,8 @@ u();addEventListener('resize',u)})();</script>
 </section>
 
 <section class="page" data-vue="confidentialite" hidden>
-  <div class="dedans">
-    <a class="retour" href="#accueil"><svg viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
+  <div class="env">
+    <a class="retour" href="#accueil"><svg width="20" height="17" viewBox="0 0 28 24" aria-hidden="true"><use href="#i-fl-g"/></svg> Retour</a>
     <h1>Confidentialité</h1>
     <h2>Données collectées</h2>
     <p>Les formulaires de groupe et de privatisation recueillent les informations nécessaires au traitement de votre demande. Elles ne sont transmises à aucun tiers.</p>
@@ -424,46 +424,42 @@ u();addEventListener('resize',u)})();</script>
     <p>Vous pouvez demander l’accès, la rectification ou l’effacement de vos données en écrivant à l’adresse de contact du site.</p>
   </div>
 </section>
+
 </main>
 
 <footer class="pied">
   <div class="env">
-    <span class="marque-pied"><img src="../assets/v3-logo.png" alt="Gustave Eiffel, l’homme derrière la tour" width="1000" height="460" loading="lazy"></span>
-    <div class="pied-cols">
-      <div class="col-1">
+    <div class="pied-haut">
+      <div><img src="../assets/logo-complet-blanc.png" alt="Gustave Eiffel, l’homme derrière la tour" width="900" height="409" loading="lazy"></div>
+      <div>
         <h2>Visiter</h2>
         <ul>
-          <li><a class="l1" href="#infos">Infos pratiques</a></li>
-          <li><a class="l2" href="#infos" data-billet>Billetterie</a></li>
-          <li><a class="l3" href="#accessibilite">Accessibilité</a></li>
-          <li><a class="l4" href="#questions">Questions</a></li>
+          <li><a href="#infos">Infos pratiques</a></li>
+          <li><a href="#infos" data-billet>Billetterie</a></li>
+          <li><a href="#accessibilite">Accessibilité</a></li>
+          <li><a href="#questions">Questions</a></li>
         </ul>
       </div>
-      <div class="col-2">
+      <div>
         <h2>Contact</h2>
         <ul>
-          <li><a class="l1" href="#reserver-groupe">Groupes</a></li>
-          <li><a class="l2" href="#privatisation">Privatisations</a></li>
-          <li><a class="l3" href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a class="l4" href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#reserver-groupe">Groupes</a></li>
+          <li><a href="#privatisation">Privatisations</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
       </div>
     </div>
-    <span class="trait"></span>
-    <p class="eyebrow">Partenaires</p>
     <div class="partenaires">
-      <svg class="pt-1" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
-      <svg class="pt-2" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
-      <svg class="pt-3" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
-      <svg class="pt-4" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
-      <svg class="pt-5" viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
+      <h2>Partenaires</h2>
+      <svg viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><svg viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><svg viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><svg viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg><svg viewBox="0 0 92 44" aria-hidden="true"><use href="#i-cadre"/></svg>
     </div>
     <div class="pied-bas">
-      <p class="copy">© 2026 Gustave Eiffel, l’homme derrière la tour. Tous droits réservés.</p>
+      <p>© 2026 Gustave Eiffel, l’homme derrière la tour. Tous droits réservés.</p>
       <ul>
-        <li><a class="lg-1" href="#mentions-legales">Mentions légales</a></li>
-        <li><a class="lg-2" href="#confidentialite">Confidentialité</a></li>
-        <li><a class="lg-3" href="#" data-cookies-ouvrir>Cookies</a></li>
+        <li><a href="#mentions-legales">Mentions légales</a></li>
+        <li><a href="#confidentialite">Confidentialité</a></li>
+        <li><a href="#" data-cookies-ouvrir>Cookies</a></li>
       </ul>
     </div>
   </div>
@@ -471,7 +467,7 @@ u();addEventListener('resize',u)})();</script>
 
 <dialog class="loupe">
   <form method="dialog"><button class="loupe-f" value="fermer">Fermer</button></form>
-  <figure><img alt=""><figcaption class="eyebrow"><span></span></figcaption></figure>
+  <figure><img alt=""><figcaption class="sur-titre"><span></span></figcaption></figure>
 </dialog>
 
 <aside class="cookies" hidden aria-label="Cookies">
