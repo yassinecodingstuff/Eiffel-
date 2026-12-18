@@ -121,7 +121,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .bt-terre-txt:hover{background:#1c1c1c}
 
 /* ------------------------------------------------------------- Le signe */
-.croix{display:inline-block;width:.88em;height:.88em;flex:none;vertical-align:-.03em}
+.croix{display:inline-block;width:.8em;height:.99em;flex:none;vertical-align:-.17em}
 .croix svg{width:100%;height:100%;display:block}
 
 /* ---------------------------------------------------------------- Héros */
@@ -133,7 +133,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:linear-gradient(180deg,rgba(11,11,11,.72) 0,rgba(11,11,11,.12) 26%,rgba(11,11,11,0) 48%,rgba(11,11,11,.55) 100%)}
 .heros .env{padding-bottom:clamp(1.5rem,3vw,2.6rem)}
 .heros-haut{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;padding-bottom:clamp(.5rem,1.4vw,1.1rem)}
-.sus{font:300 clamp(1.6rem,4.3vw,62px)/1 var(--titre);color:#fff;margin-left:clamp(0px,4.6vw,66px)}
+.sus{font:300 clamp(1.5rem,4.03vw,58px)/1 var(--titre);color:#fff;letter-spacing:-.07em;margin-left:clamp(0px,4.6vw,66px)}
+@media (min-width:621px){.sus{transform:translateY(1.41em)}}
 .heros h1{
   font:200 clamp(4.2rem,18.1vw,266px)/.84 var(--titre);color:#fff;letter-spacing:-.072em;
   text-align:center;white-space:nowrap;margin-inline:-30vw;
@@ -173,8 +174,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .tab h2 span{text-decoration:underline;text-underline-offset:.1em;text-decoration-thickness:.035em}
 .tab-bas{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;width:100%}
 .tab--g .tab-bas{flex-direction:row-reverse}
-.tab p{display:flex;gap:.9rem;max-width:min(42ch,36vw);font-size:clamp(1rem,1.67vw,24px);line-height:1.34;text-align:justify;color:#fff}
-.tab--g p{max-width:min(50ch,42vw)}
+.tab p{display:flex;gap:.78rem;max-width:min(44.5ch,37.6vw);font-size:clamp(1rem,1.67vw,24px);line-height:1.34;text-align:justify;color:#fff}
+.tab--g p{max-width:min(53ch,44.3vw)}
 @media (max-width:860px){
   .tab{min-height:0}
   .tab-img{position:relative;inset:auto;left:auto!important;right:auto!important;aspect-ratio:16/9}
@@ -202,7 +203,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ligne:first-child{border-top:0;padding-top:0}
 .ligne dt{font:500 clamp(1.05rem,1.67vw,24px)/1.15 var(--texte)}
 .ligne dd{display:flex;gap:.7rem;margin:0;font-size:clamp(.95rem,1.18vw,17px);line-height:1.42}
-.ligne .croix{margin-top:.18em;opacity:.95}
+.tab p .croix{width:2em;height:2.46em;margin-top:.19em}
+.ligne .croix{width:1.41em;height:1.76em;margin-top:0;opacity:.95}
 .tarifs{display:grid;gap:.42rem;width:100%}
 .tarifs li{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:.6rem}
 .tarifs i{border-bottom:1px dotted currentColor;opacity:.5;transform:translateY(-.25em)}
@@ -212,8 +214,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* -------------------------------------------------------- Accessibilité */
 .acces{background:var(--noir);padding-block:clamp(3rem,5.4vw,78px) clamp(3rem,5vw,70px)}
 .sur-titre{font-size:13px;color:#fafafa;margin-bottom:clamp(2.6rem,5.8vw,84px)}
-.acces h2,.gal h2,.faq h2,.grp h2{font:300 clamp(2.4rem,6.3vw,90px)/1 var(--titre);display:flex;gap:.25em;
+.acces h2,.gal h2,.faq h2,.grp h2{font:300 clamp(2.4rem,6.3vw,90px)/1 var(--titre);display:flex;gap:.21em;
   align-items:flex-start;letter-spacing:-.04em}
+.acces h2 .croix,.gal h2 .croix,.faq h2 .croix,.grp h2 .croix,.venir .croix{width:.567em;height:.7em;margin-top:.14em}
 .acces h2 span,.gal h2 span,.faq h2 span,.grp h2 span{text-decoration:underline;text-underline-offset:.09em;text-decoration-thickness:.03em}
 .acces-grille{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.78fr);gap:clamp(2rem,5vw,4.6rem);
   margin-top:clamp(1.8rem,3.6vw,3rem);align-items:start}
@@ -316,7 +319,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .faits li{display:flex;align-items:center;gap:.9rem;padding-block:.75rem;border-top:1px solid rgba(11,11,11,.16);font-size:clamp(.9rem,1.1vw,16px)}
 .faits li:last-child{border-bottom:1px solid rgba(11,11,11,.16)}
 .faits .mini{display:flex;gap:2px;flex:none}
-.faits .croix{width:11px;height:11px}
+.faits .croix{width:11px;height:13.5px}
 @media (max-width:860px){.grp-grille{grid-template-columns:1fr;gap:3rem}}
 
 /* ------------------------------------------------------------------ Pied */
