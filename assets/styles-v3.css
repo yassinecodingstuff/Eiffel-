@@ -127,27 +127,31 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ---------------------------------------------------------------- Héros */
 .heros{position:relative;min-height:min(100svh,1010px);display:flex;flex-direction:column;justify-content:flex-end;
-  overflow:hidden;isolation:isolate}
+  overflow:hidden;isolation:isolate;
+  /* La chasse du titre suit la largeur utile, barre de defilement deduite.
+     Elle ne depasse jamais la fenetre : le l d'Eiffel reste entier. */
+  --tf:min(266px,calc((100 * var(--vwu) - 26px) / 5.782),
+    clamp(calc(16.5 * var(--vwu)),
+    calc(165px + (100 * var(--vwu) - 1000px) * .2343), calc(18.1 * var(--vwu))))}
 .heros-fond{position:absolute;inset:0;z-index:-2}
 .heros-fond img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .heros::before{content:"";position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(11,11,11,.72) 0,rgba(11,11,11,.12) 26%,rgba(11,11,11,0) 48%,rgba(11,11,11,.55) 100%)}
 .heros .env{padding-bottom:clamp(1.5rem,3vw,2.6rem)}
 .heros-haut{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;padding-bottom:clamp(.5rem,1.4vw,1.1rem)}
-.sus{font:300 clamp(1.5rem,4.03vw,58px)/1 var(--titre);color:#fff;letter-spacing:-.07em;word-spacing:.438em;margin-left:clamp(0px,4.6vw,66px)}
+.sus{--fk:clamp(1.5rem,4.03vw,58px);
+  font:300 var(--fk)/1 var(--titre);color:#fff;letter-spacing:-.07em;word-spacing:.438em;flex:none;
+  /* Le blanc entre les deux mots se cale sur la hampe du t de Gustave :
+     la position suit la chasse du titre, quelle que soit la largeur. */
+  margin-left:calc(50% - 2.6px - 1.134 * var(--tf) - 4.9397 * var(--fk))}
 @media (min-width:621px){.sus{transform:translateY(1.41em)}}
 .heros h1{
-  /* La chasse du titre suit la largeur utile, barre de défilement déduite.
-     Sur grand écran il déborde comme dans la maquette ; sur petit écran il
-     se resserre pour garder le l d'Eiffel entier, avec une marge de 9 px. */
-  font-size:min(266px,calc((100 * var(--vwu) - 26px) / 5.782),
-    clamp(calc(16.5 * var(--vwu)),
-    calc(165px + (100 * var(--vwu) - 1000px) * .2343), calc(18.1 * var(--vwu))));
-  font-weight:200;line-height:.84;font-family:var(--titre);color:#fff;letter-spacing:-.072em;
+  font-size:var(--tf);font-weight:200;line-height:.84;font-family:var(--titre);color:#fff;letter-spacing:-.072em;
   text-align:center;white-space:nowrap;margin-inline:calc(-30 * var(--vwu));
 }
 @media (max-width:620px){
   .heros h1{white-space:normal;margin-inline:0;text-align:left;line-height:.9}
+  .sus{margin-left:0}
   .heros-haut{flex-direction:column;align-items:flex-start;gap:1.1rem}
 }
 
