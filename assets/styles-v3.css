@@ -25,6 +25,7 @@
 @font-face{font-family:Besley;src:url("../fonts/besley-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 
 :root{
+  --vwu:1vw;            /* 1 % de la largeur utile, hors barre de défilement */
   --noir:#0b0b0b;
   --papier:#fafafa;
   --terre:#df7753;
@@ -136,8 +137,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .sus{font:300 clamp(1.5rem,4.03vw,58px)/1 var(--titre);color:#fff;letter-spacing:-.07em;word-spacing:.438em;margin-left:clamp(0px,4.6vw,66px)}
 @media (min-width:621px){.sus{transform:translateY(1.41em)}}
 .heros h1{
-  font:200 clamp(4.2rem,18.1vw,266px)/.84 var(--titre);color:#fff;letter-spacing:-.072em;
-  text-align:center;white-space:nowrap;margin-inline:-30vw;
+  /* La chasse du titre suit la largeur utile, barre de défilement déduite.
+     Sur grand écran il déborde comme dans la maquette ; sur petit écran il
+     se resserre pour garder le l d'Eiffel entier, avec une marge de 9 px. */
+  font-size:min(266px,clamp(calc(16.9 * var(--vwu)),
+    calc(169px + (100 * var(--vwu) - 1000px) * .221), calc(18.1 * var(--vwu))));
+  font-weight:200;line-height:.84;font-family:var(--titre);color:#fff;letter-spacing:-.072em;
+  text-align:center;white-space:nowrap;margin-inline:calc(-30 * var(--vwu));
 }
 @media (max-width:620px){
   .heros h1{white-space:normal;margin-inline:0;text-align:left;line-height:.9}
