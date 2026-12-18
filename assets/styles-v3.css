@@ -139,11 +139,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:linear-gradient(180deg,rgba(11,11,11,.72) 0,rgba(11,11,11,.12) 26%,rgba(11,11,11,0) 48%,rgba(11,11,11,.55) 100%)}
 .heros .env{padding-bottom:clamp(1.5rem,3vw,2.6rem)}
 .heros-haut{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;padding-bottom:clamp(.5rem,1.4vw,1.1rem)}
-.sus{--fk:clamp(1.5rem,4.03vw,58px);
+.sus{--fk:calc(.2046 * var(--tf));
   font:300 var(--fk)/1 var(--titre);color:#fff;letter-spacing:-.07em;word-spacing:.438em;flex:none;
-  /* Le blanc entre les deux mots se cale sur la hampe du t de Gustave :
-     la position suit la chasse du titre, quelle que soit la largeur. */
-  margin-left:calc(50% - 2.6px - 1.134 * var(--tf) - 4.9397 * var(--fk))}
+  /* Le surtitre est arrime au titre : son corps et sa position se deduisent
+     de la chasse de Gustave Eiffel, pour que le E d'Exposition parte sur le
+     u et que le blanc entre les deux mots tombe sur la hampe du t. */
+  margin-left:calc(50% - 0.1px - 1.134 * var(--tf) - 4.9397 * var(--fk))}
 @media (min-width:621px){.sus{transform:translateY(1.41em)}}
 .heros h1{
   font-size:var(--tf);font-weight:200;line-height:.84;font-family:var(--titre);color:#fff;letter-spacing:-.072em;
@@ -151,7 +152,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 @media (max-width:620px){
   .heros h1{white-space:normal;margin-inline:0;text-align:left;line-height:.9}
-  .sus{margin-left:0}
+  .sus{--fk:clamp(1.1rem,4.6vw,1.7rem);margin-left:0}
   .heros-haut{flex-direction:column;align-items:flex-start;gap:1.1rem}
 }
 
