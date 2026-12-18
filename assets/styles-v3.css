@@ -140,7 +140,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   /* La chasse du titre suit la largeur utile, barre de défilement déduite.
      Sur grand écran il déborde comme dans la maquette ; sur petit écran il
      se resserre pour garder le l d'Eiffel entier, avec une marge de 9 px. */
-  font-size:min(266px,clamp(calc(16.5 * var(--vwu)),
+  font-size:min(266px,calc((100 * var(--vwu) - 26px) / 5.782),
+    clamp(calc(16.5 * var(--vwu)),
     calc(165px + (100 * var(--vwu) - 1000px) * .2343), calc(18.1 * var(--vwu))));
   font-weight:200;line-height:.84;font-family:var(--titre);color:#fff;letter-spacing:-.072em;
   text-align:center;white-space:nowrap;margin-inline:calc(-30 * var(--vwu));
